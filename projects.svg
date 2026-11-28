@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" fill="none">
+  <rect x="0.5" y="0.5" width="839" height="339" rx="6" fill="#0a0a0a" stroke="#1f1f22"/>
+
+  <!-- Header -->
+  <text x="20" y="24" fill="#c8ff00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">PUBLISHED ON BADSECTOR.CC</text>
+  <text x="820" y="24" text-anchor="end" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">8 PROJECTS</text>
+  <line x1="1" y1="38" x2="839" y2="38" stroke="#1f1f22"/>
+
+  <!-- Columns -->
+  <text x="20" y="57" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.8">PROJECT</text>
+  <text x="240" y="57" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.8">SCOPE</text>
+  <line x1="1" y1="68" x2="839" y2="68" stroke="#161618"/>
+
+  <!-- Row 1 -->
+  <text x="20" y="90" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">BS-Obfuscator Studio</text>
+  <text x="240" y="90" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">24-layer .NET protection suite, single-EXE packer, C# startup injector</text>
+  <line x1="20" y1="101" x2="820" y2="101" stroke="#141416"/>
+
+  <!-- Row 2 -->
+  <text x="20" y="123" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">BADSECTOR Loader</text>
+  <text x="240" y="123" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Unified Windows loader for auth, encrypted delivery, and updates</text>
+  <line x1="20" y1="134" x2="820" y2="134" stroke="#141416"/>
+
+  <!-- Row 3 -->
+  <text x="20" y="156" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">CS2 Client</text>
+  <text x="240" y="156" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Counter-Strike 2 client</text>
+  <line x1="20" y1="167" x2="820" y2="167" stroke="#141416"/>
+
+  <!-- Row 4 -->
+  <text x="20" y="189" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">Minecraft Client</text>
+  <text x="240" y="189" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Custom Minecraft client</text>
+  <line x1="20" y1="200" x2="820" y2="200" stroke="#141416"/>
+
+  <!-- Row 5 -->
+  <text x="20" y="222" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">HWID Spoofer</text>
+  <text x="240" y="222" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Windows hardware identifier utility</text>
+  <line x1="20" y1="233" x2="820" y2="233" stroke="#141416"/>
+
+  <!-- Row 6 -->
+  <text x="20" y="255" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">IPTV</text>
+  <text x="240" y="255" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Streaming access integrated with the store</text>
+  <line x1="20" y1="266" x2="820" y2="266" stroke="#141416"/>
+
+  <!-- Row 7 -->
+  <text x="20" y="288" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">BS-NetScope</text>
+  <text x="240" y="288" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Network traffic inspector, rule engine, and analysis lab</text>
+  <line x1="20" y1="299" x2="820" y2="299" stroke="#141416"/>
+
+  <!-- Row 8 -->
+  <text x="20" y="321" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">BS PC Optimizer</text>
+  <text x="240" y="321" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">WPF storage map, startup manager, and system cleaner</text>
+</svg>
